@@ -74,6 +74,7 @@ GitHub usernames and Scrum role assignments must be confirmed with all members b
 ## 8. Agile and Submission Documentation
 
 - [Product vision](docs/product-vision.md)
+- [Product catalogue source of truth](docs/product-catalogue-source.md)
 - [Product backlog](docs/backlog.md)
 - [Definition of Done](docs/definition-of-done.md)
 - [Sprint 1 plan](docs/sprint-1-plan.md)
@@ -88,6 +89,8 @@ GitHub usernames and Scrum role assignments must be confirmed with all members b
 - [Demo recording script](docs/demo-script.md)
 - [Peer assessment](docs/peer-assessment.md)
 - [Final submission checklist](docs/submission-checklist.md)
+- [Individual reflections folder](docs/reflections/)
+- [Group declaration](declaration.docx) — complete roles and signatures before final ZIP.
 
 Meeting records, test results, individual reflections, peer assessments, pull request reviews, signatures and demo evidence must be completed from the team's actual work. Templates are not proof that an activity occurred.
 
