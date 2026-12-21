@@ -1,44 +1,64 @@
-# WIP Policy and One-Week Observation Log
+# Individual WIP Policy and Observation Log
 
-## Proposed initial board policy
-Use the GitHub Project board columns that are already configured by the team. Apply these limits as visible project conventions or board column limits where the GitHub plan/interface supports them.
+**Workflow owner:** @Elgit4  
+**Work mode:** single-contributor Kanban  
+**Observation requirement:** at least one complete week of genuine card movement
 
-| Workflow state | WIP limit | Pull / exit policy |
-|---|---:|---|
-| Ready | 5 | Only refined stories with acceptance criteria and an estimate may enter Ready. |
-| In Progress | 2 | Do not pull new work while at the limit. Finish, pair or unblock existing work first. |
-| Review / Test | 2 | Review promptly. When full, reviewers help clear the queue before more work starts. |
-| Done | No limit | Count only items accepted against their acceptance criteria and Definition of Done. |
+## Workflow states and WIP limits
 
-The Ready limit is a queue cap; In Progress and Review/Test are the primary active-work limits. If the existing project board uses different column names, document the mapping rather than silently changing the workflow.
+| State | Limit | Entry rule | Exit rule |
+|---|---:|---|---|
+| Backlog | No limit | Recorded idea or accepted scope item | Acceptance criteria and estimate are clear; dependencies are understood |
+| Ready | 3 | Story is refined, estimated and small enough to start | Pull one item only when In Progress is empty |
+| In Progress | **1** | One story is actively being implemented | Implementation and developer checks are complete |
+| Review / Test | **1** | Work is awaiting acceptance-criteria, responsive and regression checks | All checks pass, or the card returns to In Progress with a recorded defect |
+| Done | No limit | No unfinished acceptance criterion remains | Closed only after the Definition of Done is met |
 
-## Board setup checklist
-- [ ] Add all 12 active issues (#2–#6 and #8–#14) to the project.
-- [ ] Configure or visibly document the WIP limits above.
-- [ ] Ensure the board has a clear Ready, In Progress, Review/Test and Done mapping.
-- [ ] Agree who may move cards and what evidence is required before Done.
-- [ ] Add the submitting student's index number and GitHub username to each screenshot using a visible board description/card or a screenshot annotation that does not hide GitHub content.
+The main active-work limit is one. A single contributor should not start a second story while another is in progress. Review/Test is separate from implementation to make verification visible, even though the same contributor performs the check. This is a self-review step, not an independent peer review.
 
-## One-week evidence log
-Do not fill this with retrospective or invented movement. Record actual snapshots and card movements as they happen.
+## Solo pull policy
 
-| Evidence point | Actual date/time | Column counts | Cards moved (issue number and from → to) | Screenshot / export filename |
-|---|---|---|---|---|
-| Baseline | __________ | Ready __ / In Progress __ / Review __ / Done __ | Initial state | __________ |
-| Checkpoint 1 | __________ | Ready __ / In Progress __ / Review __ / Done __ | __________ | __________ |
-| Checkpoint 2 | __________ | Ready __ / In Progress __ / Review __ / Done __ | __________ | __________ |
-| Checkpoint 3 | __________ | Ready __ / In Progress __ / Review __ / Done __ | __________ | __________ |
-| End of week | __________ | Ready __ / In Progress __ / Review __ / Done __ | Final state | __________ |
+1. Refine a story before moving it from Backlog to Ready.
+2. Keep no more than three stories in Ready.
+3. Pull exactly one story into In Progress.
+4. Finish or explicitly unblock that story before pulling another.
+5. Move completed implementation to Review/Test and run the acceptance checks.
+6. If a check fails, return the card to In Progress and record the defect.
+7. Move a story to Done only when the acceptance criteria and Definition of Done pass.
+8. Record the date/time of every state change. Do not estimate timestamps later from memory.
 
-## Screenshot requirements
-Every screenshot must show:
-- Project/board title and column headings.
-- Visible WIP policy or limits.
-- Issue cards and their current columns.
-- Capture date/time where possible.
-- Submitting student's index number and GitHub username (BC/ITN/24/120 and Elgit4 for Elvis Nyarko Boateng; if another member submits, use that person's own details).
+## Current repository snapshot — 21 December 2026
 
-Keep original PNG/JPG files. Do not create an illustrative board image and label it as a screenshot of GitHub.
+The 12 active issues (#2–#6 and #8–#14) are assigned to @Elgit4. At inspection, they remained open and in Backlog; no issue had a verified Ready, In Progress, Review/Test or Done timestamp in the available repository record. Assignment records ownership only. It does not establish that work started.
 
-## Observation window and deadline
-The supplied brief states a deadline of Monday 14 December 2026 at 7:00 PM. The repository was created on 21 December 2026, so it cannot provide genuine pre-deadline one-week history. A prospective seven-day observation may be run only if the lecturer accepts a late/resubmission or extension arrangement. Record the actual start and end dates.
+This is a baseline snapshot, not evidence of a completed one-week observation.
+
+## One-week observation record
+
+| Checkpoint | Actual date/time | Backlog | Ready | In Progress | Review/Test | Done | Card movements / source |
+|---|---|---:|---:|---:|---:|---:|---|
+| Baseline | Not yet evidenced | 12 | 0 | 0 | 0 | 0 | All 12 active issues were in Backlog at initial inspection |
+| Day 1 | Pending actual observation | — | — | — | — | — | — |
+| Day 2 | Pending actual observation | — | — | — | — | — | — |
+| Day 3 | Pending actual observation | — | — | — | — | — | — |
+| Day 4 | Pending actual observation | — | — | — | — | — | — |
+| Day 5 | Pending actual observation | — | — | — | — | — | — |
+| End of week | Pending actual observation | — | — | — | — | — | — |
+
+Do not turn the pending rows into historical events. The assignment deadline stated in the brief was 14 December 2026 at 7:00 PM; the repository evidence pack was created on 21 December 2026. A prospective week can only satisfy a late/resubmission requirement if the lecturer accepts that arrangement.
+
+## Required screenshots
+
+Capture genuine screenshots from the GitHub Project board at the baseline, at meaningful mid-week checkpoints, and at the end of the week. Each screenshot must show as much of the following as possible:
+
+- Project title and workflow columns.
+- Cards with issue numbers and titles.
+- The visible WIP limits or the board's documented WIP policy.
+- Capture date/time.
+- Student identity: **BC/ITN/24/120** and **@Elgit4**.
+
+Keep the original images. Any crop or identity annotation must not conceal the board title, columns, cards or timestamps. Do not submit a locally drawn board or markdown table as though it were a GitHub screenshot.
+
+## Bottleneck trigger
+
+If Ready is empty while Backlog contains refined stories, the constraint is backlog-to-ready preparation. If In Progress stays full while Review/Test is empty, implementation is the constraint. If Review/Test accumulates work, verification is the constraint. Use the observed queue and waiting time to identify the bottleneck; do not guess based on role titles.
