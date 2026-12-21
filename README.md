@@ -90,7 +90,7 @@ GitHub usernames and Scrum role assignments must be confirmed with all members b
 - [Peer assessment](docs/peer-assessment.md)
 - [Final submission checklist](docs/submission-checklist.md)
 - [Individual reflections folder](docs/reflections/)
-- [Group declaration](declaration.docx) — complete roles and signatures before final ZIP.
+- [Group declaration text](docs/group-declaration.md) — use the separate `declaration.docx` file for the required signed DOCX in the final ZIP.
 
 Meeting records, test results, individual reflections, peer assessments, pull request reviews, signatures and demo evidence must be completed from the team's actual work. Templates are not proof that an activity occurred.
 
