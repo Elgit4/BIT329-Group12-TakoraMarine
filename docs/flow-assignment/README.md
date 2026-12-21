@@ -1,34 +1,55 @@
-# BIT329 Flow, Forecast and Measurement Assignment
+# BIT329 Flow, Forecast and Measurement — Individual Submission Pack
 
-This folder contains the working evidence pack for the assignment brief supplied by the student on 21 December 2026.
+**Project:** Takoradi Marine & Safety Supplies  
+**Course:** BIT329 Agile Methodologies  
+**Contributor:** Elvis Nyarko Boateng  
+**Index number:** BC/ITN/24/120  
+**GitHub:** [@Elgit4](https://github.com/Elgit4)  
+**Repository:** https://github.com/Elgit4/BIT329-Group12-TakoraMarine
 
-## Required single-PDF contents
-1. Refined backlog with acceptance criteria, estimates and planning-poker record.
-2. Best/likely/worst release forecast and every assumption.
-3. Evidence of a WIP-limited board operated for at least one week, including card movement.
-4. Cycle-time and lead-time data for at least five completed items, including averages.
-5. One-page analysis of flow, the evidence-based bottleneck and one process change.
+This pack is written for a **single contributor**. No team members, group voting, peer reviewers or shared team velocity are assumed. The project backlog is managed by one contributor, Elgit4.
 
-## Current evidence status (repository inspection: 21 December 2026)
-- 12 active backlog issues exist: #2–#6 and #8–#14.
-- All 12 are currently in the Backlog status; none is assigned.
-- The current repository has only the `main` branch before this evidence branch; no pull requests were found at inspection.
-- The repository contains planning documents but no application source tree in the inspected main-branch tree.
-- The current history does not demonstrate one week of WIP movement.
-- No five completed items with start/completion timestamps were found. Therefore no actual cycle-time or lead-time average can be calculated yet.
+## Required submission contents
 
-## Integrity rules
-- Proposed story-point values and velocity scenarios are planning assumptions until the team confirms them.
-- Do not backdate card movement, invent completed work, or claim a planning-poker session that did not occur.
-- Screenshots must be captured from the actual GitHub Project board and must visibly include the submitting student's index number and GitHub username.
-- Keep raw evidence (board screenshots, issue timestamps and calculations) so the final PDF can be audited.
+1. Refined backlog, testable acceptance criteria and story-point estimates.
+2. Best/likely/worst release forecast with explicit assumptions.
+3. WIP-limited individual Kanban workflow and evidence of card movement over at least one week.
+4. Cycle-time and lead-time measurements for at least five completed items, with averages.
+5. One-page analysis of flow, the evidence-based bottleneck and one improvement.
 
-## Files
-- [Backlog estimation and poker record](backlog-estimation.md)
-- [Release forecast](release-forecast.md)
-- [WIP policy and observation log](wip-policy-and-observation-log.md)
-- [Cycle-time and lead-time data log](cycle-time-log.csv)
-- [One-page flow analysis](flow-analysis.md)
+## Verified repository baseline — 21 December 2026
 
-## Observation window
-A new prospective seven-day observation can begin only when the team starts moving actual work through the board. The assignment deadline stated in the supplied brief was Monday 14 December 2026 at 7:00 PM, which predates this repository's creation on 21 December 2026. This evidence pack therefore cannot honestly represent activity completed before the deadline. Confirm whether the lecturer has granted an extension or resubmission window.
+- The active backlog contains 12 open stories: #2–#6 and #8–#14.
+- The stories total 30 proposed story points and are all assigned to the single GitHub contributor **@Elgit4**.
+- The issues remain open and in the Backlog state. Assigning ownership did not mean work had started or been completed.
+- The issue records were created on 21 December 2026. No earlier one-week movement history is available from those records.
+- No five completed items with both start and completion timestamps were found.
+- No actual cycle-time or lead-time average can therefore be calculated from the available repository evidence.
+
+## Estimation approach for an individual
+
+Planning poker normally obtains independent estimates from several people and resolves differences through discussion. Since this is a solo submission, the estimation register uses a **single-estimator adaptation** of the Fibonacci point scale (1, 2, 3, 5, 8, 13). It is an individual estimate, not a team consensus or multi-person planning-poker session. The two largest estimates include explicit reasoning.
+
+## WIP policy
+
+The proposed individual limits are: Ready = 3, In Progress = 1, Review/Test = 1, Done = unlimited. The single-contributor workflow uses a pull system: finish or unblock the current item before starting another. Review/Test is a separate self-verification step against acceptance criteria and the Definition of Done.
+
+## Evidence integrity and limitations
+
+- Repository facts, issue links and estimates are distinguished from future observations and assumptions.
+- Do not backdate card movement, invent completed work, manufacture issue timestamps, or present sample data as measured results.
+- A repository markdown board or illustrative graphic is not a screenshot/export of the GitHub Project board.
+- The assignment brief supplied in this conversation states a deadline of **Monday 14 December 2026 at 7:00 PM**. The evidence pack was created on **21 December 2026**, after that date. It cannot honestly demonstrate that a one-week observation or five completed items existed before the deadline.
+- Confirm whether the lecturer accepts a late submission or resubmission. If accepted, run the board prospectively and replace the pending evidence sections with real dated screenshots and issue-history measurements.
+
+## Files in this pack
+
+- [Refined backlog and solo estimation register](backlog-estimation.md)
+- [Release forecast and assumptions](release-forecast.md)
+- [Individual WIP policy and observation log](wip-policy-and-observation-log.md)
+- [Cycle-time and lead-time data register](cycle-time-log.csv)
+- [Evidence-based flow analysis](flow-analysis.md)
+
+## Screenshot identification
+
+Every original board screenshot submitted must visibly identify **BC/ITN/24/120** and **@Elgit4**. Keep the unedited original image as well as any annotated submission copy.
