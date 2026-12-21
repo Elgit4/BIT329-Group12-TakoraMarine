@@ -73,6 +73,8 @@ GitHub usernames and Scrum role assignments must be confirmed with all members b
 
 ## 8. Agile and Submission Documentation
 
+- [Documentation index](docs/README.md)
+
 - [Product vision](docs/product-vision.md)
 - [Product catalogue source of truth](docs/product-catalogue-source.md)
 - [Product backlog](docs/backlog.md)
@@ -89,6 +91,7 @@ GitHub usernames and Scrum role assignments must be confirmed with all members b
 - [Demo recording script](docs/demo-script.md)
 - [Peer assessment](docs/peer-assessment.md)
 - [Final submission checklist](docs/submission-checklist.md)
+- [Submission message template](docs/submission-message.md)
 - [Individual reflections folder](docs/reflections/)
 - [Group declaration text](docs/group-declaration.md) — use the separate `declaration.docx` file for the required signed DOCX in the final ZIP.
 
