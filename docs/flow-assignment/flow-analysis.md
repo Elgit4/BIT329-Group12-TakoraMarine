@@ -26,7 +26,7 @@ During an accepted observation week, capture the board at baseline, at daily che
 - **Cycle time** = Done timestamp − In Progress timestamp.
 - **Lead time** = Done timestamp − Ready timestamp.
 
-Use calendar days consistently. Report the arithmetic mean for both measures, identify the column with the largest observed queue or waiting time, and compare WIP-limit compliance across the week. A proposed improvement target is to keep In Progress at or below one item and reduce the oldest Ready wait from the observed baseline; set a numerical wait-time target only after that baseline has been measured.
+Use calendar days consistently. Report the arithmetic mean for cycle time and lead time, identify the column with the largest observed queue or waiting time, and compare WIP-limit compliance across the week. Retain the Ready timestamp as a diagnostic, but do not substitute it for the original request timestamp when calculating lead time. A proposed improvement target is to keep In Progress at or below one item and reduce the oldest Ready wait from the observed baseline; set a numerical wait-time target only after that baseline has been measured.
 
 ## Evidence limitation
 
