@@ -9,18 +9,18 @@ This is the refined 12-story product backlog tracked through GitHub Issues. Prio
 
 | Issue | Story | Priority | Points | Sprint |
 |---|---|---|---:|---|
-| [#2](../issues/2) | Prepare the 12 product catalogue data | Must | 2 | 1 |
-| [#3](../issues/3) | Build the homepage | Must | 3 | 1 |
-| [#4](../issues/4) | Build the product catalogue grid | Must | 3 | 1 |
-| [#5](../issues/5) | Build the product details page | Must | 3 | 1 |
-| [#6](../issues/6) | Implement product search | Must | 2 | 2 |
-| [#8](../issues/8) | Implement category filtering | Must | 2 | 2 |
-| [#9](../issues/9) | Implement product sorting | Must | 2 | 2 |
-| [#10](../issues/10) | Implement product shortlist | Must | 3 | 2 |
-| [#11](../issues/11) | Save shortlist after reload | Must | 2 | 2 |
-| [#12](../issues/12) | Filter reset and empty results state | Should | 1 | 2 |
-| [#13](../issues/13) | Responsive layout and accessibility | Must | 5 | 2 |
-| [#14](../issues/14) | Custom 404 and site metadata | Should | 2 | 2 |
+| [#2](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/2) | Prepare the 12 product catalogue data | Must | 2 | 1 |
+| [#3](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/3) | Build the homepage | Must | 3 | 1 |
+| [#4](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/4) | Build the product catalogue grid | Must | 3 | 1 |
+| [#5](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/5) | Build the product details page | Must | 3 | 1 |
+| [#6](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/6) | Implement product search | Must | 2 | 2 |
+| [#8](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/8) | Implement category filtering | Must | 2 | 2 |
+| [#9](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/9) | Implement product sorting | Must | 2 | 2 |
+| [#10](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/10) | Implement product shortlist | Must | 3 | 2 |
+| [#11](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/11) | Save shortlist after reload | Must | 2 | 2 |
+| [#12](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/12) | Filter reset and empty results state | Should | 1 | 2 |
+| [#13](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/13) | Responsive layout and accessibility | Must | 5 | 2 |
+| [#14](https://github.com/Elgit4/BIT329-Group12-TakoraMarine/issues/14) | Custom 404 and site metadata | Should | 2 | 2 |
 | **Total** | **12 active stories** |  | **30** |  |
 
 ## Detailed User Stories
