@@ -11,6 +11,10 @@ This folder contains the planning, Scrum, testing and handover documents for the
 - [Team charter](team-charter.md)
 - [Group declaration reference](group-declaration.md)
 
+## Estimation and Flow Measurement
+- [Planning-poker estimation and release forecast](estimation-and-release-forecast.md)
+- [WIP policy, flow data and analysis pack](flow-measurement-pack.md)
+
 ## Sprint Evidence
 - [Sprint 1 plan](sprint-1-plan.md)
 - [Stand-up log](standups.md)
